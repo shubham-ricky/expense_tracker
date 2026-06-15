@@ -1,0 +1,16 @@
+[
+  {
+    "id": "exp_1_tuy2jwku",
+    "amount": 12.5,
+    "date": "2026-06-15",
+    "category": "Food",
+    "description": "Lunch"
+  },
+  {
+    "id": "exp_2_nq0vfiz9",
+    "amount": 30,
+    "date": "2026-06-15",
+    "category": "Transport",
+    "description": "Taxi"
+  }
+]
